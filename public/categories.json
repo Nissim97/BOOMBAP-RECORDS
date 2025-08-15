@@ -1,0 +1,50 @@
+[
+    {
+    "id": "1",
+    "name": "underground albums vinyls",
+    "image": "images/MF Doom MM..Food.jpg",
+    "categoryDescription": "Dive into the raw, unfiltered essence of hip hop with our Underground Vinyl collection. Featuring rare pressings, independent artists, and gritty beats from the streets—this is where true heads find timeless sound. Perfect for crate diggers, collectors, and fans of authentic, underground hip hop culture."
+    },
+{
+    "id": "2",
+    "name": "popular albums vinyls",
+    "image": "images/Kendrick Lamar Good Kid, M.A.A.d City.jpg",
+    "categoryDescription": "Spin the classics and discover the freshest drops. This collection features the most iconic and best-selling hip hop albums—now available on high-quality vinyl. From 90s legends to today’s chart-toppers, build your crate with essential records every hip hop fan needs."
+},
+{
+    "id": "3",
+    "name": "collab albums vinyls",
+    "image": "images/KAYTRAMINÉ Aminé & KAYTRANADA.jpg",
+    "categoryDescription": "When lyrical giants join forces—magic happens. This category brings you the best collaborative hip hop albums ever pressed, where bars bounce off bars and styles merge. Perfect synergy, now on wax."
+},
+{
+    "id": "4",
+    "name": "trap albums vinyls",
+    "image": "images/Metro Boomin HEROES & VILLAINS.jpg",
+    "categoryDescription": "Heavy bass, sharp hi-hats, and raw energy. This collection showcases essential trap records that redefined modern hip hop. Press play and feel the streets through vinyl grooves."
+},
+{
+    "id": "5",
+    "name": "uk albums vinyls",
+    "image": "/images/Dave Psychodrama.jpg",
+    "categoryDescription": "Straight out of the UK underground to global stages. Discover gritty bars, local flavor, and sharp flows from the most influential voices in British hip hop—all on vinyl."
+},
+{
+    "id": "6",
+    "name": "old school albums vinyls",
+    "image": "images/The Notorious B.I.G. Ready To Die.jpg",
+    "categoryDescription": "Take it back to where it all started. This is your crate of golden age classics, timeless beats, and pioneering MCs who built the culture. Pure nostalgia, pressed in wax."
+},
+{
+    "id": "7",
+    "name": "new arrivals album vinyls",
+    "image": "images/Kendrick Lamar GNX.jpg",
+    "categoryDescription": "Fresh drops, just in. Explore the latest vinyl releases across all styles—limited editions, reissues, and brand-new bangers waiting to spin. Updated frequently, stay ahead of the crate game."
+},
+{
+    "id": "8",
+    "name": "female rappers album vinyls",
+    "image": "images/lauryn hill the miseducation of lauryn hill.jpg",
+    "categoryDescription": "Power, poetry, and presence. Celebrate the voices of hip hop’s fiercest female MCs with this curated vinyl selection—raw lyricism, bold energy, and genre-shaping artistry on every side."
+}
+]
